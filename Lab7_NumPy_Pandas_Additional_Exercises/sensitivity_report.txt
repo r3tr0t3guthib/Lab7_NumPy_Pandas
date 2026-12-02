@@ -1,0 +1,10 @@
+SENSITIVITY & ROBUSTNESS ANALYSIS REPORT
+Student: Aragon (TUPM-26-1834) | Random Seed: 261834 | Bootstrap Repetitions: 240
+
+1. Selected Features: Feature_86, Feature_148, Feature_202, Feature_323, Feature_471
+2. Largest Change in Mean Difference: Feature_471 (Change = 0.0085)
+3. Features with Changed Difference Sign: None
+4. Features with Changed Ranking: None
+
+Interpretation:
+Comparing available-case analysis against full-dataset median imputation reveals how missing values affect group comparisons. Features with minimal missingness retain identical signs, ranks, and overlapping 95% bootstrap confidence intervals across both methods. Conversely, features with higher missingness shift toward the overall median under imputation, compressing the Fail-Pass mean difference and potentially altering feature rankings.
